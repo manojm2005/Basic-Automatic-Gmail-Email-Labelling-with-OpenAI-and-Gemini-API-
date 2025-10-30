@@ -1,0 +1,1 @@
+# Basic-Automatic-Gmail-Email-Labelling-with-OpenAI-and-Gemini-API-
